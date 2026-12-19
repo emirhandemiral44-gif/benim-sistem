@@ -1,0 +1,107 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: http://127.0.0.1:5000/
+Subject: JARVIS
+Date: Sat, 19 Dec 2026 16:04:07 GMT
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--bgq0vrUc3jaEJ4sRnBP7Q1fEV6JzUYN6jTEUaqWXhZ----"
+
+
+------MultipartBoundary--bgq0vrUc3jaEJ4sRnBP7Q1fEV6JzUYN6jTEUaqWXhZ----
+Content-Type: text/html
+Content-ID: <frame-9A666C4DB19537792A59A755971F3F26@mhtml.blink>
+Content-Transfer-Encoding: binary
+Content-Location: http://127.0.0.1:5000/
+
+<!DOCTYPE html><html lang="tr"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><link rel="stylesheet" type="text/css" href="cid:css-3beff978-e468-499f-8205-76bde5d360fc@mhtml.blink" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JARVIS</title>
+
+</head>
+<body>
+  <h1>JARVIS</h1>
+  <div style="margin:6px auto 10px; font-size:13px; color:#b0bec5;">
+    Aktif Mod: <b id="aktif-hesap" style="color:#00e5ff;">Hesap (Tam Erişim)</b>
+    <div style="display:flex; gap:8px; justify-content:center; margin-top:6px;">
+      <button style="padding:6px 12px; font-size:12px; border-color:#00e5ff;">👤 Hesabım</button>
+      <button style="padding:6px 12px; font-size:12px; border-color:#ffab00;">👥 Misafir Olarak Gir</button>
+    </div>
+  </div>
+
+  <div id="sohbet">
+    <div style="color:#80deea; margin-bottom:6px;"><b>Jarvis:</b> Hazırım. Bana yazabilir veya sesli komut verebilirsin.</div>
+  </div>
+
+  <div class="input-row">
+    <input type="text" id="yazili-komut" placeholder="Ör: youtube'da kedi videosu aç">
+    <button style="padding:10px 14px;">Gönder</button>
+  </div>
+
+  <h3>💡 WIZ LAMBA</h3>
+  <div class="grid">
+    <button>Işığı Aç</button>
+    <button>Işığı Kapat</button>
+    <button>Kırmızı</button>
+    <button>Mavi</button>
+  </div>
+
+  <h3>📺 IFALCON TV</h3>
+  <div class="grid">
+    <button class="tv-btn">TV Aç / Kapat</button>
+    <button class="tv-btn">Sessiz</button>
+    <button class="tv-btn">Ses Aç (+)</button>
+    <button class="tv-btn">Ses Kıs (-)</button>
+    <button class="yt-btn">▶ YouTube Aç</button>
+    <button class="yt-btn" style="border-color:#00e676; color:#b9f6ca;">👤 YouTube Hesabımda Aç (OK)</button>
+    <button class="mic" style="border-color:#00e676; color:#b9f6ca; margin-top:4px;">📊 Tüm Cihazların Durumu</button>
+    <button class="mic">🎤 Sesli Komut Ver</button>
+  </div>
+
+  <div class="mail-kutu" id="mail-alani">
+    <div style="color:#81c784; font-weight:bold; margin-bottom:6px; font-size:13px;">📧 E-posta Hazırla</div>
+    <input type="text" id="mail-adres" placeholder="E-posta adresi (ornek@gmail.com)">
+    <input type="text" id="mail-metin" placeholder="Mesajını yaz...">
+    <button style="width:100%; border-color:#4caf50; padding:9px;">E-posta Uygulamasında Aç</button>
+  </div>
+
+
+
+
+</body></html>
+------MultipartBoundary--bgq0vrUc3jaEJ4sRnBP7Q1fEV6JzUYN6jTEUaqWXhZ----
+Content-Type: text/css
+Content-Transfer-Encoding: binary
+Content-Location: cid:css-3beff978-e468-499f-8205-76bde5d360fc@mhtml.blink
+
+@charset "utf-8";
+
+body { background: rgb(11, 15, 25); color: rgb(0, 229, 255); font-family: Arial, sans-serif; text-align: center; padding: 14px; margin: 0px; }
+
+h1 { letter-spacing: 4px; text-shadow: rgb(0, 229, 255) 0px 0px 12px; margin: 4px 0px 8px; }
+
+h3 { color: rgb(128, 222, 234); margin: 12px 0px 6px; font-size: 13px; letter-spacing: 2px; }
+
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; max-width: 400px; margin: 0px auto; }
+
+button { background: rgb(19, 28, 49); color: rgb(255, 255, 255); border: 2px solid rgb(0, 229, 255); border-radius: 12px; padding: 12px 6px; font-size: 14px; font-weight: bold; cursor: pointer; }
+
+button:active { background: rgb(0, 229, 255); color: rgb(11, 15, 25); }
+
+.tv-btn { border-color: rgb(255, 171, 0); }
+
+.yt-btn { grid-column: span 2; border-color: rgb(255, 23, 68); color: rgb(255, 138, 128); }
+
+.mic { grid-column: span 2; border-color: rgb(255, 64, 129); color: rgb(255, 128, 171); font-size: 16px; margin-top: 4px; }
+
+#sohbet { max-width: 400px; height: 160px; overflow-y: auto; margin: 10px auto; padding: 10px; background: rgb(15, 23, 42); border: 1px solid rgb(0, 229, 255); border-radius: 12px; text-align: left; font-size: 13px; }
+
+.input-row { display: flex; gap: 6px; max-width: 400px; margin: 8px auto; }
+
+.input-row input { flex: 1 1 0%; padding: 10px; border-radius: 10px; border: 1px solid rgb(0, 229, 255); background: rgb(11, 15, 25); color: rgb(255, 255, 255); font-size: 14px; }
+
+.mail-kutu { max-width: 400px; margin: 12px auto; padding: 12px; background: rgb(17, 24, 39); border: 1px solid rgb(76, 175, 80); border-radius: 12px; text-align: left; }
+
+.mail-kutu input { width: 100%; box-sizing: border-box; padding: 8px; margin-bottom: 6px; border-radius: 8px; border: 1px solid rgb(0, 229, 255); background: rgb(11, 15, 25); color: rgb(255, 255, 255); }
+------MultipartBoundary--bgq0vrUc3jaEJ4sRnBP7Q1fEV6JzUYN6jTEUaqWXhZ------
